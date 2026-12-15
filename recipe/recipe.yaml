@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cohere
-  version: "7.3.2"
+  version: "7.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/cohere-${{ version }}.tar.gz
-  sha256: b75e17dff0d5d65fe9af80e86292f2f7081018d00b1bdddf3d13aa046836fe64
+  sha256: 81755ea7568e11278102bcf49089d612d080cfca55c69636e913053c01a603b2
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
